@@ -1,0 +1,5 @@
+ALTER TABLE "firebase_otp_users"
+  ADD COLUMN IF NOT EXISTS "full_name" TEXT,
+  ADD COLUMN IF NOT EXISTS "email" TEXT,
+  ADD COLUMN IF NOT EXISTS "city" TEXT,
+  ADD COLUMN IF NOT EXISTS "purpose" TEXT;
